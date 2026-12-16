@@ -1,12 +1,12 @@
 Ticker,ETF naam,Huidige waarde,Verschil tot piek (12m),Stijging (4m),Stijging (12m),Stijging (5y)
-LYP6.DE,Amundi Core Stoxx Europe 600 UCITS ETF Acc,€314.05,€-14.20 (-4.33%),nan%,nan%,nan%
-IBC3.DE,iShares Core MSCI EM IMI UCITS ETF USD (Dist),€5.71,€-1.12 (-16.43%),nan%,nan%,nan%
-ESIT.DE,iShares MSCI Europe Information Technology Sector UCITS ETF,€10.02,€-2.86 (-22.20%),nan%,nan%,nan%
-EX25.VI,iShares STOXX Europe 600 UCITS ETF (DE) EUR (Dist),€63.10,€-2.89 (-4.38%),nan%,nan%,nan%
-VWCE.DE,Vanguard FTSE All-World UCITS ETF USD Accumulation,€161.92,€-11.64 (-6.71%),nan%,nan%,nan%
-IS3R.DE,iShares Edge MSCI World Momentum Factor UCITS ETF USD (Acc),€89.48,€-19.36 (-17.79%),nan%,nan%,nan%
-SXR8.DE,iShares Core S&P 500 UCITS ETF USD (Acc),€699.46,€-55.22 (-7.32%),nan%,nan%,nan%
-VUSA.AS,Vanguard S&P 500 UCITS ETF,€122.78,€-9.75 (-7.35%),nan%,nan%,nan%
-EUNK.DE,iShares Core MSCI Europe UCITS ETF EUR (Acc),€103.70,€-4.58 (-4.23%),nan%,nan%,nan%
-CEMR.DE,iShares Edge MSCI Europe Momentum Factor UCITS ETF EUR (Acc),€14.77,€-1.38 (-8.52%),nan%,nan%,nan%
-EQAC.MI,Invesco EQQQ NASDAQ-100 UCITS ETF Acc,€415.33,€-61.02 (-12.81%),nan%,nan%,nan%
+LYP6.DE,Amundi Core Stoxx Europe 600 UCITS ETF Acc,€311.35,€-16.90 (-5.15%),-3.01%,11.44%,39.15%
+IBC3.DE,iShares Core MSCI EM IMI UCITS ETF USD (Dist),€5.74,€-1.09 (-15.95%),-8.00%,14.52%,23.70%
+ESIT.DE,iShares MSCI Europe Information Technology Sector UCITS ETF,€10.07,€-2.81 (-21.82%),-15.79%,21.12%,42.35%
+EX25.VI,iShares STOXX Europe 600 UCITS ETF (DE) EUR (Dist),€62.33,€-3.66 (-5.55%),-4.43%,1.71%,1.71%
+VWCE.DE,Vanguard FTSE All-World UCITS ETF USD Accumulation,€161.68,€-11.88 (-6.84%),-3.13%,13.51%,57.95%
+IS3R.DE,iShares Edge MSCI World Momentum Factor UCITS ETF USD (Acc),€90.14,€-18.70 (-17.18%),-10.72%,11.16%,55.74%
+SXR8.DE,iShares Core S&P 500 UCITS ETF USD (Acc),€699.12,€-55.56 (-7.36%),-2.41%,13.18%,66.32%
+VUSA.AS,Vanguard S&P 500 UCITS ETF,€122.77,€-9.75 (-7.36%),-2.62%,12.16%,57.27%
+EUNK.DE,iShares Core MSCI Europe UCITS ETF EUR (Acc),€102.76,€-5.52 (-5.10%),-3.00%,11.71%,54.92%
+CEMR.DE,iShares Edge MSCI Europe Momentum Factor UCITS ETF EUR (Acc),€14.69,€-1.45 (-8.98%),-7.60%,3.51%,53.03%
+EQAC.MI,Invesco EQQQ NASDAQ-100 UCITS ETF Acc,€415.00,€-61.35 (-12.88%),-4.84%,14.41%,74.76%
